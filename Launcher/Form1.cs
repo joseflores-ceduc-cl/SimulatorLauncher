@@ -96,6 +96,7 @@ namespace SimulatorLauncher
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            Text = LauncherConfigurationManager.Current.WindowTitle;
             progressBarLabel.Text = string.Empty;
             errorLabel.Text = string.Empty;
             simulatorPathTextBox.Text = Properties.Settings.Default.InstallationPath;
@@ -107,7 +108,7 @@ namespace SimulatorLauncher
 
         void SetLauncherVersion()
         {
-            string versionDesc = "Asistente insalación Simulador Ceduc " + AppConfig.FileVersion;
+            string versionDesc = "Asistente instalación Simulador Ceduc " + AppConfig.FileVersion;
             labelVersionInstallationTab.Text = versionDesc;
             labelVersionLicenseTab.Text = versionDesc;
         }
@@ -189,7 +190,7 @@ namespace SimulatorLauncher
 
         private void Form1_Shown(object sender, EventArgs e)
         {
-            // Antes de validar la licencia, se debe validar si hay una nueva versión del launcher.            
+            // Antes de validar la licencia, se debe validar si hay una nueva versión del launcher.
             CurrentState = LauncherState.CheckForLauncherUpdate;
         }
 
@@ -323,6 +324,12 @@ namespace SimulatorLauncher
 
         async void CheckForLauncherUpdate()
         {
+            if (!LauncherConfigurationManager.Current.EnableCheckForLauncherUpdate)
+            {
+                CurrentState = LauncherState.CheckingLicense;
+                return;
+            }
+
             try
             {
                 PrepareUIForReadFile(title: "Buscando actualizaciones del launcher",
@@ -366,7 +373,7 @@ namespace SimulatorLauncher
                 DebugWriteLine($"Error tratando de actualizar el launcher: {ex.Message}");
             }
 
-            // Después de tratar de actualiar el launcher, si no hay nueva versión, seguimos con la ejecución normal.
+            // Después de tratar de actualizar el launcher, si no hay nueva versión, seguimos con la ejecución normal.
             CurrentState = LauncherState.CheckingLicense;
         }
 
@@ -409,7 +416,9 @@ namespace SimulatorLauncher
         {
             string sharedPath = AppConfig.SharedPath;
             string username = AppConfig.Username;
-            string password = AppConfig.Password;            
+            string password = AppConfig.Password;
+
+            DebugWriteLine($"ReadSharedFile: sharedPath: {sharedPath}. filename: {filename}");
 
             string versionTxtPath = Path.Combine(sharedPath, filename);
 

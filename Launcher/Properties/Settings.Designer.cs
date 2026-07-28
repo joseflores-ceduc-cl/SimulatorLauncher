@@ -170,18 +170,6 @@ namespace SimulatorLauncher.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("Launcher")]
-        public string LauncherVersionSharedFolder {
-            get {
-                return ((string)(this["LauncherVersionSharedFolder"]));
-            }
-            set {
-                this["LauncherVersionSharedFolder"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("../Updater/Updater.exe")]
         public string UpdaterPath {
             get {

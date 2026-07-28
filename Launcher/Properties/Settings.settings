@@ -38,9 +38,6 @@
     <Setting Name="LauncherVersionFilename" Type="System.String" Scope="User">
       <Value Profile="(Default)">launcherVersion.json</Value>
     </Setting>
-    <Setting Name="LauncherVersionSharedFolder" Type="System.String" Scope="User">
-      <Value Profile="(Default)">Launcher</Value>
-    </Setting>
     <Setting Name="UpdaterPath" Type="System.String" Scope="User">
       <Value Profile="(Default)">../Updater/Updater.exe</Value>
     </Setting>

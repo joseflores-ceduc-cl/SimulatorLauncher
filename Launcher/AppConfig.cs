@@ -22,7 +22,7 @@ namespace SimulatorLauncher
         public static string VersionFilename => Properties.Settings.Default.VersionFilename; // Version del archivo build del simulador
         public static string? FileVersion => FileVersionInfo.GetVersionInfo(Assembly.GetExecutingAssembly().Location).FileVersion; // Versión del launcher (esta aplicación). Se configura en las Propiedades/Paquete/Version del archivo.
         public static string LauncherVersionFilename => Properties.Settings.Default.LauncherVersionFilename;
-        public static string LauncherVersionSharedFolder => Properties.Settings.Default.LauncherVersionSharedFolder;
+        public static string LauncherVersionSharedFolder => LauncherConfigurationManager.Current.LauncherVersionSharedFolder;
         public static string UpdaterPath => Properties.Settings.Default.UpdaterPath;
         public static int TimeoutSimulatorProcess => Properties.Settings.Default.TimeoutSimulatorProcess;
 
