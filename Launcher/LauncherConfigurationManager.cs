@@ -1,4 +1,6 @@
 
+using System.Diagnostics;
+
 namespace SimulatorLauncher
 {
     public enum LauncherConfigurationType { TruckSimulator, PortSimulator }
@@ -19,22 +21,27 @@ namespace SimulatorLauncher
                         WindowTitle = "Simulador Camión Minero Ceduc UCN - Asistente de Instalación",
                         EnableCheckForLauncherUpdate = true,
                         LauncherVersionSharedFolder = "Launcher",
+                        EnableLicenseValidation = true,
+                        BuildsSharedFolder = string.Empty, // No hay una carpeta adicional a los builds del simulador del camión
+                        SimulatorFolderName = "CeducMiningTruck",
                         //TODO revisar estas vars
                         SimulatorName = "TODO_TruckSimulator",
                         RemoteVersionFolder = "TODO_\\\\Servidor\\updatesim\\",
-                        EnableLicenseValidation = true,
                         EnablePipeHandshake = true,
-                        
+
                     };
                 case LauncherConfigurationType.PortSimulator:
                     return new LauncherConfiguration()
                     {
                         WindowTitle = "Simulador Portuario Ceduc UCN - Asistente de Instalación",
-                        EnableCheckForLauncherUpdate = true,
-                        LauncherVersionSharedFolder = "LauncherPort",
+                        EnableCheckForLauncherUpdate = false, //TODO pasar a true al generar la versión Release
+                        LauncherVersionSharedFolder = "PortLauncher",
+                        EnableLicenseValidation = false,
+                        BuildsSharedFolder = "PortBuilds", // Dentro de SharedPath, esta carpeta tiene los builds del simulador portuario.
+                        SimulatorFolderName = "CeducPort",
+
                         SimulatorName = "TODO_STSSimulator",
                         RemoteVersionFolder = "TODO_\\\\Servidor\\updatesimSTS\\",
-                        EnableLicenseValidation = false,
                         EnablePipeHandshake = false,
                     };
             }

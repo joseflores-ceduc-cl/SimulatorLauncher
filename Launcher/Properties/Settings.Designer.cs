@@ -50,18 +50,6 @@ namespace SimulatorLauncher.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CeducMiningTruck")]
-        public string SimulatorFolderName {
-            get {
-                return ((string)(this["SimulatorFolderName"]));
-            }
-            set {
-                this["SimulatorFolderName"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("NOMBRE_VERSION_LOCAL_INSTALADA")]
         public string LocalVersion {
             get {

@@ -115,6 +115,12 @@ namespace SimulatorLauncher
 
         async void LicenseValidation()
         {
+            if (!LauncherConfigurationManager.Current.EnableLicenseValidation)
+            {
+                CurrentState = LauncherState.LicenseValid;
+                return;
+            }
+
             try
             {
                 string licenseID = LicenseServiceMock.GenerateLicenseID();
@@ -272,7 +278,11 @@ namespace SimulatorLauncher
                 // Leer version.txt.
                 // En caso de leer el archivo version.txt desde una ruta HTTP: string versionTxt = await http.GetStringAsync(AppConfig.VersionTxtUrl);
                 // Pero ahora estamos usando una nuta compartida: el contiendo del archivo es el nombre del .zip con la ultima version.
-                string versionTxt = await ReadSharedFileAsync(AppConfig.VersionFilename);
+
+                // Como la carpeta compartida puede tener builds de diferentes simuladores (camión, grúa STS),
+                // hay un folder adicional dentro del cual están los builds y el archivo version.txt para cada proyecto.
+                string versionPath = Path.Combine(AppConfig.BuildsSharedFolder, AppConfig.VersionFilename);
+                string versionTxt = await ReadSharedFileAsync(versionPath);
 
                 ResetProgressBar(0);
                 string downloadUrl = versionTxt.Trim();
@@ -283,7 +293,9 @@ namespace SimulatorLauncher
                 {
                     DebugWriteLine($"Contenido archivo version.txt: {downloadUrl}");
                 }
-                remoteVersion = downloadUrl;                
+
+                // El archivo a descargar debe estar en la misma carpeta que el archivo version.txt
+                remoteVersion = Path.Combine(AppConfig.BuildsSharedFolder, downloadUrl);
 
                 if (remoteVersion == localVersion)
                 {
@@ -417,10 +429,9 @@ namespace SimulatorLauncher
             string sharedPath = AppConfig.SharedPath;
             string username = AppConfig.Username;
             string password = AppConfig.Password;
-
-            DebugWriteLine($"ReadSharedFile: sharedPath: {sharedPath}. filename: {filename}");
-
             string versionTxtPath = Path.Combine(sharedPath, filename);
+
+            DebugWriteLine($"ReadSharedFile: versionTxtPath: {versionTxtPath}");
 
             string versionContent;
 
@@ -593,7 +604,7 @@ namespace SimulatorLauncher
                 await ExtractNewVersion();
                 Properties.Settings.Default.LocalVersion = remoteVersion;
                 Properties.Settings.Default.Save();
-                TryLaunchCurrentBuild();
+                TryLaunchCurrentBuild(); // TODO: en caso que la instalación actual tenga problemas habría que validar el retorno de esta función y solicitar la reinstalación, como se hace en el caso cuando remoteVersion == localVersion.
                 Application.Exit();
             }
             catch (Exception ex)
@@ -783,7 +794,7 @@ namespace SimulatorLauncher
 
         private void buttonExecLocalVersion_Click(object sender, EventArgs e)
         {
-            TryLaunchCurrentBuild();
+            TryLaunchCurrentBuild(); // TODO: en caso que la instalación actual tenga problemas habría que validar el retorno de esta función y solicitar la reinstalación, como se hace en el caso cuando remoteVersion == localVersion.
             Application.Exit();
         }
 

@@ -19,6 +19,7 @@ namespace SimulatorLauncher
         public static string SharedPath => DecryptIfNeeded(Properties.Settings.Default.SharedPath);
         public static string Username => DecryptIfNeeded(Properties.Settings.Default.Username);
         public static string Password => DecryptIfNeeded(Properties.Settings.Default.Password);
+        public static string BuildsSharedFolder => LauncherConfigurationManager.Current.BuildsSharedFolder;
         public static string VersionFilename => Properties.Settings.Default.VersionFilename; // Version del archivo build del simulador
         public static string? FileVersion => FileVersionInfo.GetVersionInfo(Assembly.GetExecutingAssembly().Location).FileVersion; // Versión del launcher (esta aplicación). Se configura en las Propiedades/Paquete/Version del archivo.
         public static string LauncherVersionFilename => Properties.Settings.Default.LauncherVersionFilename;
@@ -30,7 +31,7 @@ namespace SimulatorLauncher
 
         // === Instalación/Extracción ===
         // Carpeta donde se extraerá el simulador. Se limpia antes de cada instalación.
-        public static string SimulatorInstallPath = System.IO.Path.Combine(Properties.Settings.Default.InstallationPath, Properties.Settings.Default.SimulatorFolderName);
+        public static string SimulatorInstallPath = System.IO.Path.Combine(Properties.Settings.Default.InstallationPath, LauncherConfigurationManager.Current.SimulatorFolderName);
 
         // Nombre del archivo temporal .zip durante la descarga
         public static readonly string TempZipPath = System.IO.Path.Combine(

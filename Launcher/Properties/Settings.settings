@@ -8,9 +8,6 @@
     <Setting Name="VersionTxtUrl" Type="System.String" Scope="User">
       <Value Profile="(Default)">https://www.dropbox.com/scl/fi/z9hed81o23c83vjqut1va/version.txt?rlkey=1fte8dtqxlz3hfhyik52jntmn&amp;st=vv3m1k6a&amp;dl=1</Value>
     </Setting>
-    <Setting Name="SimulatorFolderName" Type="System.String" Scope="User">
-      <Value Profile="(Default)">CeducMiningTruck</Value>
-    </Setting>
     <Setting Name="LocalVersion" Type="System.String" Scope="User">
       <Value Profile="(Default)">NOMBRE_VERSION_LOCAL_INSTALADA</Value>
     </Setting>
