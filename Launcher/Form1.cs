@@ -464,7 +464,7 @@ namespace SimulatorLauncher
 
                 string exePath = GetSimulatorExePath();
 
-                DebugWriteLine($"LaunchCurrentBuild.exePath: {exePath}");
+                DebugWriteLine($"LaunchCurrentBuild.exe Path: {exePath}");
 
                 if (string.IsNullOrEmpty(exePath))
                 {
@@ -497,6 +497,12 @@ namespace SimulatorLauncher
             {
                 DebugWriteLine("Error: No se pudo iniciar el proceso del simulador.");
                 return false;
+            }
+
+            if (!LauncherConfigurationManager.Current.EnablePipeHandshake)
+            {
+                DebugWriteLine("La configuración del launcher no requiere comunicación con pipes.");
+                return true;
             }
 
             float timeoutInSeconds = AppConfig.TimeoutSimulatorProcess;

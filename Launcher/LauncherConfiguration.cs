@@ -9,12 +9,6 @@ namespace SimulatorLauncher
         public bool EnableLicenseValidation;
         public string BuildsSharedFolder = string.Empty;
         public string SimulatorFolderName = string.Empty;
-
-        // TODO agregar todas las propiedades de configuración necesarias
-        public string SimulatorName = string.Empty;
-        public string RemoteVersionFolder = string.Empty; // ej: \\Servidor\updatesim\
         public bool EnablePipeHandshake;
-
-        
     }
 }

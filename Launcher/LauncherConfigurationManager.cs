@@ -24,11 +24,7 @@ namespace SimulatorLauncher
                         EnableLicenseValidation = true,
                         BuildsSharedFolder = string.Empty, // No hay una carpeta adicional a los builds del simulador del camión
                         SimulatorFolderName = "CeducMiningTruck",
-                        //TODO revisar estas vars
-                        SimulatorName = "TODO_TruckSimulator",
-                        RemoteVersionFolder = "TODO_\\\\Servidor\\updatesim\\",
                         EnablePipeHandshake = true,
-
                     };
                 case LauncherConfigurationType.PortSimulator:
                     return new LauncherConfiguration()
@@ -39,9 +35,6 @@ namespace SimulatorLauncher
                         EnableLicenseValidation = false,
                         BuildsSharedFolder = "PortBuilds", // Dentro de SharedPath, esta carpeta tiene los builds del simulador portuario.
                         SimulatorFolderName = "CeducPort",
-
-                        SimulatorName = "TODO_STSSimulator",
-                        RemoteVersionFolder = "TODO_\\\\Servidor\\updatesimSTS\\",
                         EnablePipeHandshake = false,
                     };
             }
