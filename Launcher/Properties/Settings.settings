@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="SimulatorLauncher.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="InstallationPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="VersionTxtUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://www.dropbox.com/scl/fi/z9hed81o23c83vjqut1va/version.txt?rlkey=1fte8dtqxlz3hfhyik52jntmn&amp;st=vv3m1k6a&amp;dl=1</Value>
+    </Setting>
+    <Setting Name="SimulatorFolderName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">CeducMiningTruck</Value>
+    </Setting>
+    <Setting Name="LocalVersion" Type="System.String" Scope="User">
+      <Value Profile="(Default)">NOMBRE_VERSION_LOCAL_INSTALADA</Value>
+    </Setting>
+    <Setting Name="LicenseData" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="SharedPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">aSp9asImB72idL5YdnkbWILI61EYRmSZ9nACLYgL9tCNHMBkEvK5f2l3oj60iwfB</Value>
+    </Setting>
+    <Setting Name="Username" Type="System.String" Scope="User">
+      <Value Profile="(Default)">IlILxbSSnz//v13R5krXKEvx7ovvMrPI2owuNlXqeQI=</Value>
+    </Setting>
+    <Setting Name="Password" Type="System.String" Scope="User">
+      <Value Profile="(Default)">MPjJ3VtAvLpyNemMrob6frJspn4PPRDj0Fo/pgg8FPw=</Value>
+    </Setting>
+    <Setting Name="VersionFilename" Type="System.String" Scope="User">
+      <Value Profile="(Default)">version.txt</Value>
+    </Setting>
+    <Setting Name="ShortcutName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Simulador Ceduc UCN</Value>
+    </Setting>
+    <Setting Name="UseCrypto" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="LauncherVersionFilename" Type="System.String" Scope="User">
+      <Value Profile="(Default)">launcherVersion.json</Value>
+    </Setting>
+    <Setting Name="LauncherVersionSharedFolder" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Launcher</Value>
+    </Setting>
+    <Setting Name="UpdaterPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">../Updater/Updater.exe</Value>
+    </Setting>
+    <Setting Name="TimeoutSimulatorProcess" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">20</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

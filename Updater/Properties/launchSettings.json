@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Updater": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\leo\\Trabajo\\CeducUCN\\Github\\SW-Camion-Minero\\SimulatorLauncher\\Updater\\bin\\Debug\\current D:\\Leo\\Trabajo\\temp_launcher_latest.zip"
+    }
+  }
+}
