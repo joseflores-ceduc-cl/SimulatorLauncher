@@ -27,7 +27,7 @@ namespace SimulatorLauncher
         public static string UpdaterPath => Properties.Settings.Default.UpdaterPath;
         public static int TimeoutSimulatorProcess => Properties.Settings.Default.TimeoutSimulatorProcess;
 
-        public static string ShortcutName => Properties.Settings.Default.ShortcutName;        
+        public static string ShortcutName => LauncherConfigurationManager.Current.ShortcutName;
 
         // === Instalación/Extracción ===
         // Carpeta donde se extraerá el simulador. Se limpia antes de cada instalación.

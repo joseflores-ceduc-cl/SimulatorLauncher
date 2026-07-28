@@ -10,5 +10,6 @@ namespace SimulatorLauncher
         public string BuildsSharedFolder = string.Empty;
         public string SimulatorFolderName = string.Empty;
         public bool EnablePipeHandshake;
+        public string ShortcutName = string.Empty;
     }
 }

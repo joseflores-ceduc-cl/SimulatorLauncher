@@ -26,9 +26,6 @@
     <Setting Name="VersionFilename" Type="System.String" Scope="User">
       <Value Profile="(Default)">version.txt</Value>
     </Setting>
-    <Setting Name="ShortcutName" Type="System.String" Scope="User">
-      <Value Profile="(Default)">Simulador Ceduc UCN</Value>
-    </Setting>
     <Setting Name="UseCrypto" Type="System.Boolean" Scope="User">
       <Value Profile="(Default)">True</Value>
     </Setting>

@@ -25,17 +25,19 @@ namespace SimulatorLauncher
                         BuildsSharedFolder = string.Empty, // No hay una carpeta adicional a los builds del simulador del camión
                         SimulatorFolderName = "CeducMiningTruck",
                         EnablePipeHandshake = true,
+                        ShortcutName = "Simulador Minero Ceduc UCN",
                     };
                 case LauncherConfigurationType.PortSimulator:
                     return new LauncherConfiguration()
                     {
                         WindowTitle = "Simulador Portuario Ceduc UCN - Asistente de Instalación",
-                        EnableCheckForLauncherUpdate = false, //TODO pasar a true al generar la versión Release
+                        EnableCheckForLauncherUpdate = true,
                         LauncherVersionSharedFolder = "PortLauncher",
                         EnableLicenseValidation = false,
                         BuildsSharedFolder = "PortBuilds", // Dentro de SharedPath, esta carpeta tiene los builds del simulador portuario.
                         SimulatorFolderName = "CeducPort",
                         EnablePipeHandshake = false,
+                        ShortcutName = "Simulador Portuario Ceduc UCN",
                     };
             }
 

@@ -122,18 +122,6 @@ namespace SimulatorLauncher.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("Simulador Ceduc UCN")]
-        public string ShortcutName {
-            get {
-                return ((string)(this["ShortcutName"]));
-            }
-            set {
-                this["ShortcutName"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("True")]
         public bool UseCrypto {
             get {

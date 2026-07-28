@@ -24,7 +24,7 @@ namespace SimulatorLauncher
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
-            ShortcutCreator.CreateDesktopShortcutIfMissing();
+            ShortcutCreator.CreateDesktopShortcut(forceRecreate: true);
 
             Application.Run(new Form1());
 
