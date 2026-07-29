@@ -1,6 +1,3 @@
-
-using System.Diagnostics;
-
 namespace SimulatorLauncher
 {
     public static class LauncherConfigurationManager

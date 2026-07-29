@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <FileVersion>2.0</FileVersion>
+    <FileVersion>3.0</FileVersion>
     <Configurations>Debug;Release;Debug Truck;Release Truck;Debug Port;Release Port</Configurations>
   </PropertyGroup>
 
