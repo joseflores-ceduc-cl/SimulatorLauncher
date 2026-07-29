@@ -1,18 +1,30 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36301.6 d17.14
+VisualStudioVersion = 17.14.36301.6
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimulatorLauncher", "SimulatorLauncher.csproj", "{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug Port|Any CPU = Debug Port|Any CPU
+		Debug Truck|Any CPU = Debug Truck|Any CPU
 		Debug|Any CPU = Debug|Any CPU
+		Release Port|Any CPU = Release Port|Any CPU
+		Release Truck|Any CPU = Release Truck|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug Port|Any CPU.ActiveCfg = Debug Port|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug Port|Any CPU.Build.0 = Debug Port|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug Truck|Any CPU.ActiveCfg = Debug Truck|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug Truck|Any CPU.Build.0 = Debug Truck|Any CPU
 		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release Port|Any CPU.ActiveCfg = Release Port|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release Port|Any CPU.Build.0 = Release Port|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release Truck|Any CPU.ActiveCfg = Release Truck|Any CPU
+		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release Truck|Any CPU.Build.0 = Release Truck|Any CPU
 		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E0F8996-F7C9-4BBF-BC33-E2AE83AFD462}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection

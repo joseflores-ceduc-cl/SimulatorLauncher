@@ -8,6 +8,27 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>LauncherIcon.ico</ApplicationIcon>
     <FileVersion>2.0</FileVersion>
+    <Configurations>Debug;Release;Debug Truck;Release Truck;Debug Port;Release Port</Configurations>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Truck|AnyCPU'">
+    <AssemblyName>TruckSimulatorLauncher</AssemblyName>
+    <DefineConstants>$(DefineConstants);TRUCK</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Truck|AnyCPU'">
+    <AssemblyName>TruckSimulatorLauncher</AssemblyName>
+    <DefineConstants>$(DefineConstants);TRUCK</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Port|AnyCPU'">
+    <AssemblyName>PortSimulatorLauncher</AssemblyName>
+    <DefineConstants>$(DefineConstants);PORT</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release Port|AnyCPU'">
+    <AssemblyName>PortSimulatorLauncher</AssemblyName>
+    <DefineConstants>$(DefineConstants);PORT</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
